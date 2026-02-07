@@ -1,0 +1,67 @@
+[
+  {
+    "metric_id": "KRI-SEC-001",
+    "category": "security",
+    "name": "Critical & High Risks",
+    "data_points": [
+      {"period": "2024-07", "value": 8},
+      {"period": "2024-08", "value": 7},
+      {"period": "2024-09", "value": 6},
+      {"period": "2024-10", "value": 5},
+      {"period": "2024-11", "value": 5},
+      {"period": "2024-12", "value": 4}
+    ]
+  },
+  {
+    "metric_id": "KRI-SEC-002",
+    "category": "security",
+    "name": "Total Open Risks",
+    "data_points": [
+      {"period": "2024-07", "value": 18},
+      {"period": "2024-08", "value": 17},
+      {"period": "2024-09", "value": 15},
+      {"period": "2024-10", "value": 14},
+      {"period": "2024-11", "value": 13},
+      {"period": "2024-12", "value": 12}
+    ]
+  },
+  {
+    "metric_id": "KRI-OPS-001",
+    "category": "operational",
+    "name": "SLA Compliance Rate",
+    "data_points": [
+      {"period": "2024-07", "value": 78.0},
+      {"period": "2024-08", "value": 80.0},
+      {"period": "2024-09", "value": 82.0},
+      {"period": "2024-10", "value": 85.0},
+      {"period": "2024-11", "value": 88.0},
+      {"period": "2024-12", "value": 91.0}
+    ]
+  },
+  {
+    "metric_id": "KRI-COMP-001",
+    "category": "compliance",
+    "name": "Average Control Effectiveness",
+    "data_points": [
+      {"period": "2024-07", "value": 68.0},
+      {"period": "2024-08", "value": 70.0},
+      {"period": "2024-09", "value": 71.0},
+      {"period": "2024-10", "value": 73.0},
+      {"period": "2024-11", "value": 72.0},
+      {"period": "2024-12", "value": 74.0}
+    ]
+  },
+  {
+    "metric_id": "KRI-OPS-002",
+    "category": "operational",
+    "name": "Mean Time to Remediate (days)",
+    "data_points": [
+      {"period": "2024-07", "value": 62},
+      {"period": "2024-08", "value": 58},
+      {"period": "2024-09", "value": 55},
+      {"period": "2024-10", "value": 50},
+      {"period": "2024-11", "value": 48},
+      {"period": "2024-12", "value": 45}
+    ]
+  }
+]

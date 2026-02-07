@@ -1,0 +1,261 @@
+[
+  {
+    "risk_id": "RSK-001",
+    "title": "Privileged Access Abuse",
+    "description": "Excessive privileged accounts without just-in-time access controls increase risk of insider threat or credential compromise.",
+    "category": "cybersecurity",
+    "domain": "access_management",
+    "status": "treatment_in_progress",
+    "inherent_likelihood": 4,
+    "inherent_impact": 5,
+    "residual_likelihood": 3,
+    "residual_impact": 4,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Implement PAM solution with JIT access and session recording.",
+    "treatment_due_date": "2025-03-31",
+    "risk_owner": "Michael Torres - CISO",
+    "business_unit": "IT Security",
+    "controls": [
+      {"control_id": "CTL-001", "name": "MFA for Admin Access", "effectiveness": 85.0},
+      {"control_id": "CTL-002", "name": "Quarterly Access Reviews", "effectiveness": 70.0}
+    ],
+    "tags": ["identity", "insider-threat", "nist-pr.ac"]
+  },
+  {
+    "risk_id": "RSK-002",
+    "title": "Unpatched Critical Vulnerabilities",
+    "description": "Legacy systems running unpatched software with known CVEs, exposed to potential exploitation.",
+    "category": "cybersecurity",
+    "domain": "vulnerability_management",
+    "status": "treatment_in_progress",
+    "inherent_likelihood": 5,
+    "inherent_impact": 4,
+    "residual_likelihood": 3,
+    "residual_impact": 3,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Accelerated patching program and WAF deployment for legacy apps.",
+    "treatment_due_date": "2025-02-28",
+    "risk_owner": "Sarah Chen - VP Engineering",
+    "business_unit": "Engineering",
+    "controls": [
+      {"control_id": "CTL-003", "name": "Weekly Vulnerability Scans", "effectiveness": 80.0},
+      {"control_id": "CTL-004", "name": "WAF Protection", "effectiveness": 75.0}
+    ],
+    "tags": ["vulnerability", "patching", "nist-de.cm"]
+  },
+  {
+    "risk_id": "RSK-003",
+    "title": "Cloud Misconfiguration",
+    "description": "Inconsistent cloud security configurations across multi-cloud environment (AWS, Azure) creating exposure.",
+    "category": "cybersecurity",
+    "domain": "cloud_security",
+    "status": "assessed",
+    "inherent_likelihood": 4,
+    "inherent_impact": 4,
+    "residual_likelihood": 3,
+    "residual_impact": 3,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Deploy CSPM tool and enforce infrastructure-as-code for all cloud resources.",
+    "treatment_due_date": "2025-06-30",
+    "risk_owner": "David Park - Cloud Architect",
+    "business_unit": "Cloud Operations",
+    "controls": [
+      {"control_id": "CTL-005", "name": "CIS Benchmark Scans", "effectiveness": 65.0}
+    ],
+    "tags": ["cloud", "configuration", "nist-pr.ds"]
+  },
+  {
+    "risk_id": "RSK-004",
+    "title": "Ransomware Disruption",
+    "description": "Ransomware attack could encrypt critical business systems and data, disrupting operations for days.",
+    "category": "cybersecurity",
+    "domain": "endpoint_security",
+    "status": "treatment_planned",
+    "inherent_likelihood": 4,
+    "inherent_impact": 5,
+    "residual_likelihood": 2,
+    "residual_impact": 4,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "EDR deployment, network segmentation, immutable backups, and tabletop exercises.",
+    "treatment_due_date": "2025-04-30",
+    "risk_owner": "Michael Torres - CISO",
+    "business_unit": "IT Security",
+    "controls": [
+      {"control_id": "CTL-006", "name": "EDR/XDR Platform", "effectiveness": 90.0},
+      {"control_id": "CTL-007", "name": "Immutable Backups", "effectiveness": 95.0},
+      {"control_id": "CTL-008", "name": "Email Security Gateway", "effectiveness": 85.0}
+    ],
+    "tags": ["ransomware", "bcdr", "nist-rs.rp"]
+  },
+  {
+    "risk_id": "RSK-005",
+    "title": "Third-Party Data Breach",
+    "description": "Critical vendor handling PII/PHI data suffers a breach, exposing organization's customer data.",
+    "category": "third_party",
+    "domain": "vendor_management",
+    "status": "monitoring",
+    "inherent_likelihood": 3,
+    "inherent_impact": 5,
+    "residual_likelihood": 2,
+    "residual_impact": 4,
+    "treatment_strategy": "transfer",
+    "treatment_plan": "Annual vendor assessments, contractual breach notification clauses, cyber insurance.",
+    "treatment_due_date": "2025-12-31",
+    "risk_owner": "Lisa Johnson - Vendor Risk Manager",
+    "business_unit": "GRC",
+    "controls": [
+      {"control_id": "CTL-009", "name": "Annual Vendor Assessments", "effectiveness": 75.0},
+      {"control_id": "CTL-010", "name": "Cyber Insurance", "effectiveness": 60.0}
+    ],
+    "tags": ["vendor", "supply-chain", "data-breach"]
+  },
+  {
+    "risk_id": "RSK-006",
+    "title": "Regulatory Non-Compliance (GDPR)",
+    "description": "Data processing activities may not fully comply with GDPR requirements, risking fines up to 4% of annual revenue.",
+    "category": "compliance",
+    "domain": "regulatory_compliance",
+    "status": "treatment_in_progress",
+    "inherent_likelihood": 3,
+    "inherent_impact": 5,
+    "residual_likelihood": 2,
+    "residual_impact": 3,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "DPIA program, consent management platform, DPO appointment.",
+    "treatment_due_date": "2025-03-31",
+    "risk_owner": "Robert Kim - DPO",
+    "business_unit": "Legal & Compliance",
+    "controls": [
+      {"control_id": "CTL-011", "name": "Privacy Impact Assessments", "effectiveness": 70.0},
+      {"control_id": "CTL-012", "name": "Consent Management", "effectiveness": 80.0}
+    ],
+    "tags": ["gdpr", "privacy", "regulatory"]
+  },
+  {
+    "risk_id": "RSK-007",
+    "title": "Business Continuity Gap",
+    "description": "BC/DR plans for tier-2 applications have not been tested in 18 months.",
+    "category": "operational",
+    "domain": "business_continuity",
+    "status": "assessed",
+    "inherent_likelihood": 3,
+    "inherent_impact": 4,
+    "residual_likelihood": 3,
+    "residual_impact": 3,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Schedule and execute DR tests for all tier-2 applications by Q2 2025.",
+    "treatment_due_date": "2025-06-30",
+    "risk_owner": "Karen White - CTO",
+    "business_unit": "IT Operations",
+    "controls": [
+      {"control_id": "CTL-013", "name": "BCP Documentation", "effectiveness": 60.0}
+    ],
+    "tags": ["bcdr", "resilience", "nist-rc.rp"]
+  },
+  {
+    "risk_id": "RSK-008",
+    "title": "Insider Data Exfiltration",
+    "description": "Lack of comprehensive DLP controls enables potential data exfiltration by malicious insiders.",
+    "category": "cybersecurity",
+    "domain": "data_protection",
+    "status": "treatment_planned",
+    "inherent_likelihood": 3,
+    "inherent_impact": 5,
+    "residual_likelihood": 2,
+    "residual_impact": 3,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Deploy Microsoft Purview DLP across all endpoints and cloud services.",
+    "treatment_due_date": "2025-09-30",
+    "risk_owner": "Michael Torres - CISO",
+    "business_unit": "IT Security",
+    "controls": [
+      {"control_id": "CTL-014", "name": "Email DLP Rules", "effectiveness": 55.0},
+      {"control_id": "CTL-015", "name": "CASB", "effectiveness": 65.0}
+    ],
+    "tags": ["dlp", "insider-threat", "data-loss"]
+  },
+  {
+    "risk_id": "RSK-009",
+    "title": "Inadequate Security Logging",
+    "description": "Logging coverage gaps in legacy systems and SaaS applications limit threat detection capability.",
+    "category": "cybersecurity",
+    "domain": "security_operations",
+    "status": "treatment_in_progress",
+    "inherent_likelihood": 4,
+    "inherent_impact": 3,
+    "residual_likelihood": 3,
+    "residual_impact": 2,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Extend SIEM log collection to all critical systems and SaaS platforms.",
+    "treatment_due_date": "2025-05-31",
+    "risk_owner": "Patricia Gomez - SOC Manager",
+    "business_unit": "Security Operations",
+    "controls": [
+      {"control_id": "CTL-016", "name": "SIEM Platform", "effectiveness": 75.0}
+    ],
+    "tags": ["logging", "siem", "nist-de.ae"]
+  },
+  {
+    "risk_id": "RSK-010",
+    "title": "Application Security Debt",
+    "description": "Multiple production applications contain known OWASP Top 10 vulnerabilities without remediation timeline.",
+    "category": "cybersecurity",
+    "domain": "application_security",
+    "status": "assessed",
+    "inherent_likelihood": 4,
+    "inherent_impact": 4,
+    "residual_likelihood": 3,
+    "residual_impact": 3,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Integrate SAST/DAST into CI/CD pipeline. Establish secure coding training program.",
+    "treatment_due_date": "2025-08-31",
+    "risk_owner": "Sarah Chen - VP Engineering",
+    "business_unit": "Engineering",
+    "controls": [
+      {"control_id": "CTL-017", "name": "SAST Scanner", "effectiveness": 60.0},
+      {"control_id": "CTL-018", "name": "Code Review Process", "effectiveness": 70.0}
+    ],
+    "tags": ["appsec", "owasp", "devsecops"]
+  },
+  {
+    "risk_id": "RSK-011",
+    "title": "Change Management Control Weakness",
+    "description": "Emergency changes bypass standard CAB approval process without adequate post-implementation review.",
+    "category": "operational",
+    "domain": "change_management",
+    "status": "identified",
+    "inherent_likelihood": 3,
+    "inherent_impact": 3,
+    "residual_likelihood": 3,
+    "residual_impact": 2,
+    "treatment_strategy": "mitigate",
+    "treatment_plan": "Strengthen emergency change process with mandatory post-implementation review.",
+    "treatment_due_date": "2025-04-30",
+    "risk_owner": "Karen White - CTO",
+    "business_unit": "IT Operations",
+    "controls": [
+      {"control_id": "CTL-019", "name": "ITSM Change Management", "effectiveness": 65.0}
+    ],
+    "tags": ["change-management", "itil", "operational"]
+  },
+  {
+    "risk_id": "RSK-012",
+    "title": "Physical Data Center Access",
+    "description": "Shared co-location facility has insufficient access logging for organization's caged area.",
+    "category": "operational",
+    "domain": "physical_security",
+    "status": "accepted",
+    "inherent_likelihood": 2,
+    "inherent_impact": 3,
+    "residual_likelihood": 2,
+    "residual_impact": 2,
+    "treatment_strategy": "accept",
+    "treatment_plan": "Risk accepted — migrating to cloud within 12 months will eliminate this risk.",
+    "risk_owner": "Tom Richards - Facilities",
+    "business_unit": "Facilities",
+    "controls": [
+      {"control_id": "CTL-020", "name": "Badge Access System", "effectiveness": 70.0}
+    ],
+    "tags": ["physical", "data-center"]
+  }
+]

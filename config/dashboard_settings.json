@@ -1,0 +1,40 @@
+{
+    "organization": "CyberGuard NG",
+    "dashboard": {
+        "name": "Technology Risk KRI Dashboard",
+        "version": "1.0",
+        "reporting_frequency": "monthly"
+    },
+    "risk_appetite": {
+        "critical": 0,
+        "high": 5,
+        "medium": 15,
+        "low": 50
+    },
+    "sla_days": {
+        "critical": 15,
+        "high": 30,
+        "medium": 90,
+        "low": 180
+    },
+    "escalation": {
+        "level_1_days_before_due": 7,
+        "level_2_days_overdue": 7,
+        "level_3_days_overdue": 14,
+        "level_1_contact": "Risk Manager",
+        "level_2_contact": "CISO",
+        "level_3_contact": "CRO / Board Risk Committee"
+    },
+    "thresholds": {
+        "portfolio_score_green": 40,
+        "portfolio_score_yellow": 60,
+        "sla_compliance_target": 90,
+        "control_effectiveness_target": 80
+    },
+    "report_output": {
+        "output_directory": "reports_output",
+        "formats": ["markdown", "html"],
+        "include_committee_report": true,
+        "include_remediation_report": true
+    }
+}
